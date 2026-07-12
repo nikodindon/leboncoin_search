@@ -1,0 +1,14 @@
+# Configuration sensible
+.env
+
+# Rapports générés
+*.md
+!README.md
+
+# Cache Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logs
+*.log
